@@ -1,0 +1,372 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000 !important;
+} 
+
+@font-face {
+  font-family: Orbitron;
+  src: url('./font-family/Orbitron-Regular.ttf');
+}
+
+
+
+.scrollbar
+{
+	margin-left: 10px;
+	float: left;
+	height: 812px;
+	width: 330px;
+	background: #000000;
+	/*overflow-y: scroll;*/
+	margin-bottom: 11px;
+}
+
+.force-overflow
+{
+	min-height: 50px;
+}
+
+
+
+#style-4::-webkit-scrollbar-track
+{
+	-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+	background-color: #F5F5F5;
+}
+
+#style-4::-webkit-scrollbar
+{
+	width: 4px;
+	background-color: #F5F5F5;
+}
+
+#style-4::-webkit-scrollbar-thumb
+{
+	background-color: #000000;
+	border: 2px solid #555555;
+}
+
+
+.user-avatar{
+  width: 44px;
+  height: 38px !important;
+  margin-right: 12px;
+  border: 2px solid #fed501;
+  border-radius: 50%;
+}
+
+.container .col-md-9{
+  /*padding: 46px 0;*/
+  background-image: url('./img/play-frame-1-2.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  }
+
+a i.fa-plus{
+  padding: 8px 10px;
+  background-color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  border: 4px solid #fbd52b;
+  border-radius: 50%;
+  color: #000;
+}
+.play-game-right ul li{
+  font-family: Orbitron;
+  color: #fff;
+  list-style: none;
+  padding: 10px 0;
+  font-size: 20px;
+}
+
+.btn-background-img {
+  background-image: url('./img/btn-background-img.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 82px;
+  width: 258px;
+  text-align: center;
+  /* margin: auto; */
+  margin-bottom: 25px;
+  }
+  
+  .exit_btn_background_btn{
+      background-image: url('./img/btn-background-img.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 82px;
+  width: 258px;
+  text-align: center;
+  /* margin: auto; */
+  margin-bottom: 25px;
+  margin-left: 30px;
+  }
+  
+  .play-game-right{
+    position: relative;
+    }
+    .play-game-right::before {
+    content: url('./img/play-frame-2-1.png');
+    position: absolute;
+    /* height: 100px; */
+    /* width: 100px; */
+    top: -5px;
+    left: -7px;
+    }
+
+.play-game-right {
+  text-align: center;
+  }
+  .play-game-right h6{
+    text-align: center;
+  }
+  /* .play-game-right img {
+  padding: 0px 0 40px;
+  } */
+
+
+a.exit-btn {
+  padding: 20px 100px;
+  text-decoration: none;
+  color: #000;
+  text-align: center;
+  line-height: 77px;
+  margin-top: 20px;
+  border-radius:5px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+a.total-spectators-btn {
+  /*padding: 20px 100px;*/
+  text-decoration: none;
+  color: #000;
+  text-align: center;
+  line-height: 77px;
+  margin-top: 20px;
+  border-radius:5px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.user-img{
+  width: 60px;
+  height: 62px !important;
+  border: 4px solid #fbd52b;
+  border-radius: 50%;
+  border: 1;
+}
+
+.container_1 {
+  /* position: fixed ; */
+
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  /*gap: 30px;*/
+}
+
+.counter {
+  display: flex;
+  color: #ffff;
+  gap: 10px;
+  /* background-color: #fbd52b; */
+  /*padding: 15px 15px;*/
+  /* border: 1px solid #fbd52b; */
+  border-radius: 5px;
+}
+.counter div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.next-player {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 22px;
+}
+.occupied {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.occupied.whitePiece {
+  background-color: white;
+}
+
+.occupied.blackPiece {
+  background-color: black;
+}
+
+
+.game {
+  background-color: #4c4c4c;
+  width: 500px;
+  height: 500px;
+  border: 4px solid #ababab;
+  display: flex;
+  flex-direction: column;
+}
+
+.game .row_1 {
+  width: 100%;
+  height: 10%;
+  display: flex;
+}
+
+.game .row_1 .column {
+  width: 10%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.game .row_1 .column .occupied {
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+}
+
+.game .row_1 .column .occupied.blackPiece {
+  background-color: black;
+}
+
+.game .row_1 .column .occupied.whitePiece {
+  background-color: white;
+}
+
+.game .row_1 .column.whiteCase {
+  background-color: #4c382e;
+}
+
+.game .row_1 .column.blackCase {
+  background-color: #ecc59a;
+}
+
+.readyToMove {
+  background-color: green;
+}
+
+/* modal style */
+*{
+  margin: 0;
+  padding: 0;
+}
+
+button{
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+
+/* body {
+    font-family: sans-serif;
+    position: relative;
+    font-size: 16px;
+    background: #021820;
+    line-height: 1.6;
+    color: #fff;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+  } */
+
+  /* .modal {
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.15s ease-out;
+  }
+  
+  .effect{
+    visibility: visible;
+    opacity: 1;
+  } */
+
+  /* .modal-content {
+    position: fixed;
+    z-index: 2;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    background-color: #ecc59a;
+    border-radius: 20px;
+  } */
+  
+  .modal-body {
+    padding: 5em;
+    color: black;
+  }
+
+  .modal-body p{
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    color: black;
+  }
+
+.modalClose {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    position: fixed;
+    width: 40px;
+    height: 40px;
+  }
+  .modalClose:before, .modalClose:after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: #ecc59a;
+    border-radius: 4px;
+  }
+  .modalClose:before {
+    transform: rotate(45deg);
+  }
+  .modalClose:after {
+    transform: rotate(-45deg);
+  }
+
+  .modal .btn-container{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .modal .btn{
+    background-color: #4c382e;
+    color: white;
+    padding: 10px 40px;
+    border: 1px solid #4c382e;
+    border-radius: 5px;
+  }

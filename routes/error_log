@@ -1,0 +1,4 @@
+[19-Mar-2025 21:28:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/checkers4money/public_html/routes/web.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/routes/web.php on line 28

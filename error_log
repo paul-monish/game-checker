@@ -1,0 +1,2 @@
+[13-Oct-2024 03:13:37 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 8.0.30. in /home/checkers4money/public_html/vendor/composer/platform_check.php on line 24
+[02-Nov-2024 23:40:38 UTC] PHP Fatal error:  Cannot use Carbon\Carbon as Carbon because the name is already in use in /home/checkers4money/public_html/app/Http/Controllers/PaymentController.php on line 11

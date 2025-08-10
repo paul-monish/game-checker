@@ -1,0 +1,138 @@
+@media only screen and  (max-width: 1360px) { 
+  .banner-section .banner-content h1 {
+    font-size: 95px;
+}
+ }
+
+@media only screen and (max-width:1160px)   { 
+  .banner-section .banner-content h1 {
+    font-size: 90px;
+}
+.navbar ul li {
+  padding: 0 2px;
+}
+.navbar ul li a {
+
+  font-size: 15px;
+
+}
+
+.search-icon a i {
+  padding: 11px 12px 10px;
+}
+
+.logo-img img {
+  width: 250px;
+    height: 90px;
+}
+
+ }
+
+@media only screen and (max-width:991px){
+  /*RESPONSIVE NAVIGATION*/
+  .mobile-menu{
+    display: block;
+  }
+
+  .desktop-header{
+    display: none;
+  }
+  .latest-game h5 {
+  
+    padding: 23px 11px;
+    width: 88%;
+    font-size: 16px;
+  
+  }
+
+  /*RESPONSIVE NAVIGATION*/
+}
+
+@media only screen and  (max-width: 768px)  {  
+
+  .banner-section .banner-content {
+    text-align: center;
+    padding: 35px 0 0;
+}
+.second-wrap {
+  padding: 5px 0 60px 0;
+}
+
+.my-owl-nav1 .my-next-button1 img {
+  left: 2px;
+  top: 265px;
+  z-index: 999;
+}
+.my-owl-nav1 .my-prev-button1 img {
+  right: 2px;
+  top: 268px;
+  z-index: 999;
+}
+
+}
+
+@media only screen and  (max-width: 576px)  { 
+
+  .banner-section .banner-content {
+    text-align: center;
+    padding: 130px 0 0;
+}
+
+.my-owl-nav1 .my-next-button1 img {
+  left: 19px;
+  top: 265px;
+  z-index: 999;
+}
+.my-owl-nav1 .my-prev-button1 img {
+  right: 15px;
+  top: 268px;
+  z-index: 999;
+}
+
+.latest-game h5 {
+  
+  padding: 23px 11px;
+  width: 88%;
+  font-size: 16px;
+
+}
+.fourth-wrap {
+  padding: 0px 0;
+  background-color: #021820;
+}
+.third-wrap .frame {
+  padding: 50px 5px;
+  background-image: none;
+  /* z-index: 0; */
+}
+.payment-authorize-section .frame {
+  /* border: 4px solid #bbc6e2; */
+  padding: 50px 0;
+  background-image: none;
+
+}
+.stack-2 {
+  position: absolute;
+  top: 330px;
+  right: 10px;
+}
+
+
+.third-wrap .inner-div.first::before {
+  content: '';
+}
+.third-wrap .inner-div.second::before {
+  content: '';
+}
+.third-wrap .inner-div.third::before {
+  content: '';
+}
+.pay-h1 .heading-image {
+  height: 70px;
+  padding: 0 12px;
+}
+
+ }
+
+@media only screen and  (max-width: 375px)  {  }
+

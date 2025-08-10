@@ -1,0 +1,439 @@
+.item.small_card img {
+    border-radius: 50%;
+    width: 55px !important;
+    height: 70px;
+    object-fit: cover;
+}
+
+.inner-content {
+    padding: 50px 20px;
+}
+
+.item.small_card h5 {
+    color: #55a8f3;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.item.small_card p.small_card_content {
+    font-size: 10px;
+}
+
+.item.small_card {
+    text-align: -webkit-center;
+    background: #000000;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #142936;
+}
+.ticker {
+    margin: 0 0 40px 0;
+}
+.navbar-header {
+    position: relative;
+    border: 1px solid #279bab;
+}
+.navbar-header::before {
+    content: url('../images/banner-left.png');
+    position: absolute;
+    /* width: 50px; */
+    /* height: 40px; */
+    top: -15px;
+    left: -18px;
+}
+.navbar-header::after {
+    content: url('../images/banner-right.png');
+    position: absolute;
+    /* width: 50px; */
+    /* height: 40px; */
+    top: -15px;
+    right: -18px;
+}
+
+.logo-lg img{
+    width:150px;
+    height: 80px;
+}
+
+.login-btn {
+    background-image: url('../images/pay-btn.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px 32px;
+    margin-left: 55px;
+}
+@font-face {
+    font-family: 'Orbitron';
+    src: url('../font-family/static/Orbitron-Black.ttf');
+}
+.login-btn a{
+    text-decoration: none;
+    color: #000;
+    font-family: 'Orbitron'
+}
+
+.search-btn {
+    background-image: url('../images/search-btn.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px 66px;
+    margin-left: 35px;
+    position: relative;
+}
+
+.search-btn  a{
+    text-decoration: none;
+    color: #000;
+    font-family: 'Orbitron'
+}
+
+
+.login-btn img{
+    width: 22px;
+}
+
+.search-btn  i{
+    font-size: 20px;
+    /* text-align: center; */
+    position: absolute;
+    top: 23px;
+    right: 32px;
+}
+
+
+
+
+
+.user-dashboard-banner {
+    background-image: url('../images/banner-img.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 450px;
+    border-radius: 45px;
+    border: 1px solid #279bab;
+    position: relative;
+}
+
+.user-dashboard-banner .profile-div {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #031f28;
+    border: 1px solid #279bab;
+    /* height: 95px; */
+    padding: 20px 30px;
+    border-radius: 44px;
+}
+    .user-dashboard-banner .game-rating {
+        display: flex;
+        justify-content: space-between;
+        padding-left: 0;
+    }
+
+    .user-dashboard-banner .game-rating  li{
+        list-style: none;
+        position: relative;
+    }
+    .user-dashboard-banner .game-rating  li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 135px;
+    width: 2px;
+    height: 55px;
+    background-color: #858585;
+}
+    .user-dashboard-banner  p {
+        margin-bottom: 6px;
+        font-size: 16px;
+        text-align: center;
+    }
+    .user-dashboard-banner .game-rating h5{
+        font-size: 24px;
+        font-family: Orbitron;
+    }
+
+    .user-dashboard-banner .banner-location {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    }
+    .user-dashboard-banner .banner-location li{
+    list-style: none;
+    margin: 0 17px;
+    }
+    .user-dashboard-banner .banner-location li img.usa-flag{
+        width: 25px;
+        margin-right: 10px;
+    }
+
+    .user-dashboard-banner .banner-location h3{
+        font-family: Orbitron;
+    
+    }
+    .user-dashboard-banner .banner-location p{
+        text-align: right;
+    }
+    .user-dashboard-banner .banner-location .flag-div{
+        position: relative;
+    }
+    .user-dashboard-banner .banner-location .flag-div::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    right: -25px;
+    width: 2px;
+    height: 55px;
+    background-color: #858585;
+}
+
+.about-header img{
+    width: 35px;
+    color: #fed501;
+    margin-right: 10px;
+}
+.about-main-div .about-header h4{
+    font-size: 30px;
+    font-family: Orbitron;
+    margin-top: 10px;
+    padding-bottom: 15px;
+}
+.about-main-div .about-header {
+    border-bottom: 1px solid #333;
+}
+.about-main-div{
+    border-radius: 50px;
+    border: 1px solid #279bab;
+    padding: 25px 35px;
+}
+.about-main-div .description{
+    font-size: 14px;
+    margin: 0;
+    color: #fff;
+    padding: 20px 0;
+    line-height: 26px;
+}
+.new-profile-prize-div {
+    border-bottom: 1px solid #333 ;
+    padding-bottom: 20px;
+}
+.new-profile-prize-div .profile {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.new-profile-prize-div .profile img{
+    width: 40px;
+}
+.new-profile-prize-div p,.new-profile-prize-div h4{
+    margin-bottom: 6px;
+}
+
+.new-profile-prize-div .profile .profile-name {
+    margin-left: 20px;
+}
+
+.about-main-div .balance-div img{
+    width: 30px;
+} 
+
+.about-main-div .balance-div h3{
+    font-family: 'Orbitron';
+    font-size: 18px;
+    font-weight: 400;
+    padding-left: 20px;
+} 
+
+.profile-name h4{
+    font-family: 'Orbitron';
+    font-size: 14px;
+}
+.balance-div h6{
+padding-bottom: 20px;
+font-family: 'Orbitron';
+font-size: 14px;
+
+}
+.balance-div{
+    margin-bottom: 20px;
+}
+
+.user-table-div {
+    background-color: #02181f !important;
+    border-radius: 50px !important;
+    border-color: #279bab !important;
+}
+
+.user-table-div .card-header {
+    background-color: #02181f !important;
+    border-color: transparent !important;
+    border-radius: 55px !important;
+    padding: 50px 20px !important;
+}
+
+
+.user-table-div  .card-body {
+    color: #adb5bd;
+    padding-top: 0px !important;
+    margin-top: 0px !important;
+    background-color: #02181f !important;
+    border-radius: 55px !important;
+}
+
+.user-table-div .card-header img{
+    width: 40px;
+    margin-right: 20px;
+}
+
+.header-profile-user {
+    max-width: 65% !important;
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 5px solid #fed501;
+}
+
+.user-dashboard-banner .banner-location li img.chess-flag {
+    width: 50px;
+}
+
+.user-dashboard-banner .banner-location li img.twitter-flag {
+    width: 50px;
+}
+.user-dashboard-banner .user-img-div{
+    position: absolute;
+    top: 10px;
+    transform: translate(50%,-50%);
+    right: 50%;
+}
+
+.edit-btn {
+    text-align: center;
+}
+
+.edit-btn a {
+    background-image: url('../images/edit-btn.png');
+    background-position: center;
+    background-size: cover;
+    padding: 20px 25px;
+    border-radius: 25px;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    color: #000;
+    font-family: Orbitron;
+    text-align: center;
+}
+
+body[data-layout-mode=dark] {
+    background-color: #02181f !important;
+    color: #fff !important;
+}
+.checkers-pay-div {
+    background-image: url('../images/chesswithscarecrow.png');
+    height: 470px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50px;
+    border: 1px solid #279bab;
+    margin-top: 30px;
+}
+
+
+.inner-content h2{
+    font-family: Orbitron;
+}
+
+.pay-btn a{
+    background-image: url('../images/pay-btn.png');
+    /* height: 350px; */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 25px 35px;
+    text-decoration: none;
+    color: #000;
+    font-family: 'Orbitron';
+    /* margin-top: 33px; */
+    text-transform: uppercase;
+    /* margin-top: 25px; */
+}
+
+.tab-div ul {
+    display: flex;
+    justify-content: flex-start;
+    border-radius: 15px;
+    border: 1px solid #279bab;
+}
+.tab-div ul li {
+    list-style: none;
+    margin: 5px 13px;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-family: Orbitron;
+}
+.tab-div ul li.active{
+    background-color: #012b39;
+} 
+.tab-div-content h4{
+    font-family: Orbitron;
+}
+.about-main-div .about-header img.more{
+    filter: brightness(0) invert(0.5);
+}
+.full-stop-required {
+    position: relative;
+    padding-left: 20px;
+}
+.full-stop-required a::before{
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: 17px;
+  left: 2px;
+  background-color: #279bab;
+  border-radius: 50%;
+}
+
+
+
+.admin-dashboard.checkers-pay-div .inner-content {
+    padding: 120px 20px 77px;
+}
+
+.admin-table-div td img {
+    height: 59px !important;
+    margin-right:10px;
+}
+
+.admin-dashboard-card .card {
+    border: 1px solid #279bab !important;
+    border-radius: 15px !important;
+    background-color: #02181f !important;
+
+}
+.admin-dashboard-card .bg-soft-primary {
+    background-color: rgb(254 213 1)!important;
+    border-radius: 12px !important;
+}
+.admin-dashboard-card  .text-primary {
+    color: #02181f !important;
+}
+
+.admin-dashboard-card .bg-soft-success {
+    background-color: rgb(254 213 1)!important;
+    border-radius: 12px !important;
+}
+
+
+.admin-dashboard-card .text-success {
+    color: #02181f !important;
+}
+
+.admin-table-div h5{
+    font-family: Orbitron;
+}

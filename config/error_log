@@ -1,0 +1,24 @@
+[19-Dec-2024 18:06:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/checkers4money/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/config/app.php on line 16
+[25-Jan-2025 14:37:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/checkers4money/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/config/app.php on line 16
+[10-Feb-2025 07:07:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/checkers4money/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/config/database.php on line 18
+[19-Mar-2025 21:28:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/checkers4money/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/config/app.php on line 16
+[14-Apr-2025 02:11:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/checkers4money/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/config/app.php on line 16
+[15-Apr-2025 12:27:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/checkers4money/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/checkers4money/public_html/config/app.php on line 16
